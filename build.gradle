@@ -94,7 +94,7 @@ publishing {
 modrinth {
 	token = project.modrinth_token
 	projectId = "q8rZUpjS"
-	versionNumber = "${project.mod_version}-${project.minecraft_version}"
+	versionNumber = "${project.mod_version}"
 	versionName = "Expanded Weaponry ${project.mod_version} - ${project.minecraft_version}"
 	versionType = project.version_type
 	uploadFile = jar
