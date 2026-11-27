@@ -1,5 +1,5 @@
-accessWidener v2 official
+accessWidener v2 named
 
-accessible method net/minecraft/world/item/equipment/ArmorMaterials makeDefense (IIIII)Ljava/util/Map;
-accessible method net/minecraft/world/entity/projectile/arrow/AbstractArrow isInGround ()Z
-accessible field net/minecraft/world/entity/projectile/arrow/AbstractArrow inGroundTime I
+accessible field net/minecraft/world/entity/projectile/AbstractArrow inGround Z
+accessible field net/minecraft/world/entity/projectile/AbstractArrow inGroundTime I
+accessible field net/minecraft/world/entity/npc/VillagerTrades$ItemsForEmeralds itemStack Lnet/minecraft/world/item/ItemStack;

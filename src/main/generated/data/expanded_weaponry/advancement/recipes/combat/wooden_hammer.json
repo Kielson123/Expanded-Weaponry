@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:wooden_hammer"
+        "recipe": "expanded_weaponry:wooden_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
@@ -21,7 +21,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#minecraft:wooden_tool_materials"
+            "items": "#minecraft:planks"
           }
         ]
       },

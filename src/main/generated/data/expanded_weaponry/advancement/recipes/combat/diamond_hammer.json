@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "diamond": {
+    "has_diamond": {
       "conditions": {
         "items": [
           {
-            "items": "#minecraft:diamond_tool_materials"
+            "items": "minecraft:diamond"
           }
         ]
       },
@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:diamond_hammer"
+        "recipe": "expanded_weaponry:diamond_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -31,7 +31,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "diamond",
+      "has_diamond",
       "has_stick"
     ]
   ],

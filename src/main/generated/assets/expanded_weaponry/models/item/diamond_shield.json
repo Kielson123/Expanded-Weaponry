@@ -1,5 +1,13 @@
 {
   "parent": "minecraft:item/shield",
+  "overrides": [
+    {
+      "model": "expanded_weaponry:item/diamond_shield_blocking",
+      "predicate": {
+        "blocking": 1
+      }
+    }
+  ],
   "textures": {
     "particle": "expanded_weaponry:item/diamond_shield"
   }

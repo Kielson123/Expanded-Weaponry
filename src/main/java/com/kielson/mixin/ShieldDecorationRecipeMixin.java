@@ -1,10 +1,12 @@
 package com.kielson.mixin;
 
 import com.kielson.ExpandedWeaponryTags;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.BannerItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.CustomRecipe;
 import net.minecraft.world.item.crafting.ShieldDecorationRecipe;
@@ -18,8 +20,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(ShieldDecorationRecipe.class)
 public abstract class ShieldDecorationRecipeMixin extends CustomRecipe {
-    public ShieldDecorationRecipeMixin() {
-        super();
+    public ShieldDecorationRecipeMixin(CraftingBookCategory category) {
+        super(category);
     }
 
     @Unique
@@ -71,8 +73,8 @@ public abstract class ShieldDecorationRecipeMixin extends CustomRecipe {
         cir.setReturnValue(!shieldStack.isEmpty() && !bannerStack.isEmpty());
     }
 
-    @Inject(method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;)Lnet/minecraft/world/item/ItemStack;", at = @At("HEAD"), cancellable = true)
-    private void ExpandedWeaponry$injectedAssemble(CraftingInput input, CallbackInfoReturnable<ItemStack> cir) {
+    @Inject(method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;", at = @At("HEAD"), cancellable = true)
+    private void ExpandedWeaponry$injectedAssemble(CraftingInput input, HolderLookup.Provider registries, CallbackInfoReturnable<ItemStack> cir) {
         ItemStack bannerStack = ItemStack.EMPTY;
         ItemStack shieldStack = ItemStack.EMPTY;
 

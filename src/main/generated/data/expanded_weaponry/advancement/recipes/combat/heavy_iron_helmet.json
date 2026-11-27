@@ -1,27 +1,27 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_the_recipe": {
-      "conditions": {
-        "recipes": "expanded_weaponry:heavy_iron_helmet"
-      },
-      "trigger": "minecraft:recipe_unlocked"
-    },
-    "iron": {
+    "has_iron_ingot": {
       "conditions": {
         "items": [
           {
-            "items": "#minecraft:iron_tool_materials"
+            "items": "minecraft:iron_ingot"
           }
         ]
       },
       "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "expanded_weaponry:heavy_iron_helmet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
     }
   },
   "requirements": [
     [
       "has_the_recipe",
-      "iron"
+      "has_iron_ingot"
     ]
   ],
   "rewards": {

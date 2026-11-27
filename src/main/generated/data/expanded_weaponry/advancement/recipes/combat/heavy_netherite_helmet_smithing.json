@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#minecraft:netherite_tool_materials"
+            "items": "minecraft:netherite_ingot"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:heavy_netherite_helmet_smithing"
+        "recipe": "expanded_weaponry:heavy_netherite_helmet_smithing"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

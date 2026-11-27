@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:stone_hammer"
+        "recipe": "expanded_weaponry:stone_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

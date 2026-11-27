@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "h": "#minecraft:wooden_tool_materials",
-    "s": "minecraft:stick"
+    "h": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
   },
   "pattern": [
     "hhh",
@@ -11,6 +15,7 @@
     " s "
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:wooden_hammer"
   }
 }

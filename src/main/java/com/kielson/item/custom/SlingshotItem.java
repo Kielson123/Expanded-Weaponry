@@ -2,11 +2,9 @@ package com.kielson.item.custom;
 
 import com.kielson.ExpandedWeaponryTags;
 import com.kielson.item.CustomBow;
-import java.util.function.Predicate;
-
 import com.kielson.util.RangedWeaponStats;
+import java.util.function.Predicate;
 import net.minecraft.world.item.ItemStack;
-import org.jspecify.annotations.NonNull;
 
 public class SlingshotItem extends CustomBow {
     public SlingshotItem(Properties settings) {
@@ -14,7 +12,7 @@ public class SlingshotItem extends CustomBow {
     }
 
     @Override
-    public @NonNull Predicate<ItemStack> getAllSupportedProjectiles() {
+    public Predicate<ItemStack> getAllSupportedProjectiles() {
         return stack -> stack.is(ExpandedWeaponryTags.SLINGSHOT_PROJECTILES);
     }
 

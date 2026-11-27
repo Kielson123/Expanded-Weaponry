@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "b": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "b  ",
+    " s ",
+    "  s"
+  ],
+  "result": {
+    "count": 1,
+    "id": "expanded_weaponry:stone_spear"
+  }
+}

@@ -2,14 +2,19 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "h": "minecraft:stick",
-    "s": "minecraft:string"
+    "h": {
+      "item": "minecraft:stick"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
   },
   "pattern": [
     "hsh",
     " h "
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:slingshot"
   }
 }

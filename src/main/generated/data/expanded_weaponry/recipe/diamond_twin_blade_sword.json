@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "b": "#minecraft:diamond_tool_materials",
-    "s": "minecraft:stick"
+    "b": {
+      "item": "minecraft:diamond"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
   },
   "pattern": [
     "  b",
@@ -11,6 +15,7 @@
     "b  "
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:diamond_twin_blade_sword"
   }
 }

@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "gold": {
+    "has_gold_ingot": {
       "conditions": {
         "items": [
           {
-            "items": "#minecraft:gold_tool_materials"
+            "items": "minecraft:gold_ingot"
           }
         ]
       },
@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:golden_greatsword"
+        "recipe": "expanded_weaponry:golden_greatsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -31,7 +31,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "gold",
+      "has_gold_ingot",
       "has_stick"
     ]
   ],

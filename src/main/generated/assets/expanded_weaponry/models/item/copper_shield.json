@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/shield",
-  "textures": {
-    "particle": "expanded_weaponry:item/copper_shield"
-  }
-}

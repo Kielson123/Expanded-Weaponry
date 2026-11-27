@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "b": "#minecraft:gold_tool_materials",
-    "s": "minecraft:stick"
+    "b": {
+      "item": "minecraft:gold_ingot"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
   },
   "pattern": [
     " bb",
@@ -11,6 +15,7 @@
     "sb "
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:golden_greatsword"
   }
 }

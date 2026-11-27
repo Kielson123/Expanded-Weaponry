@@ -6,8 +6,8 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
-import net.minecraft.world.entity.projectile.arrow.Arrow;
+import net.minecraft.world.entity.projectile.AbstractArrow;
+import net.minecraft.world.entity.projectile.Arrow;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import org.spongepowered.asm.mixin.Mixin;
@@ -39,7 +39,7 @@ public abstract class ArrowEntityMixin extends AbstractArrow {
         }
         if (this.getOwner() instanceof Player player && !player.hasInfiniteMaterials()) {
             if (serverLevel.getRandom().nextBoolean()) {
-                this.spawnAtLocation(serverLevel, this.getPickupItemStackOrigin().getItem());
+                this.spawnAtLocation(this.getPickupItemStackOrigin().getItem());
             }
         }
         this.discard();
@@ -47,12 +47,12 @@ public abstract class ArrowEntityMixin extends AbstractArrow {
 
     @Inject(method = "tick", at = @At("HEAD"))
     protected void ExpandedWeaponry$onGroundHit(CallbackInfo ci) {
-        if (!(this.level() instanceof ServerLevel serverLevel) || !expandedWeaponry$isSlingshotProjectile()) {
+        if (!(this.level() instanceof ServerLevel) || !expandedWeaponry$isSlingshotProjectile()) {
             return;
         }
-        if (this.isInGround() && this.inGroundTime != 0) {
+        if (this.inGround && this.inGroundTime != 0) {
             if (this.getOwner() instanceof Player player && !player.hasInfiniteMaterials()) {
-                this.spawnAtLocation(serverLevel, this.getPickupItemStackOrigin().getItem());
+                this.spawnAtLocation(this.getPickupItemStackOrigin().getItem());
             }
             this.discard();
         }

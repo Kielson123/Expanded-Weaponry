@@ -1,5 +1,4 @@
 {
-	"format_version": "1.21.11",
 	"credit": "Made with Blockbench",
 	"parent": "minecraft:item/handheld",
 	"display": {
@@ -33,9 +32,6 @@
 		},
 		"fixed": {
 			"rotation": [0, 180, 0],
-			"scale": [1.25, 1.25, 1]
-		},
-		"on_shelf": {
 			"scale": [1.25, 1.25, 1]
 		}
 	}

@@ -2,14 +2,19 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "b": "#minecraft:wooden_tool_materials",
-    "s": "minecraft:stick"
+    "b": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
   },
   "pattern": [
     "b",
     "s"
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:wooden_dagger"
   }
 }

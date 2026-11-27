@@ -2,14 +2,19 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "#": "#minecraft:diamond_tool_materials",
-    "b": "minecraft:diamond_block"
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "b": {
+      "item": "minecraft:diamond_block"
+    }
   },
   "pattern": [
     "#b#",
     "# #"
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:heavy_diamond_helmet"
   }
 }

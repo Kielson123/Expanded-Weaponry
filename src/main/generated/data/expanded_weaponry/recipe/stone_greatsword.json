@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "b": "#minecraft:stone_tool_materials",
-    "s": "minecraft:stick"
+    "b": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
   },
   "pattern": [
     " bb",
@@ -11,6 +15,7 @@
     "sb "
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:stone_greatsword"
   }
 }

@@ -2,8 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "m": "#minecraft:gold_tool_materials",
-    "p": "#minecraft:planks"
+    "m": {
+      "item": "minecraft:gold_ingot"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    }
   },
   "pattern": [
     "pmp",
@@ -11,6 +15,7 @@
     " p "
   ],
   "result": {
+    "count": 1,
     "id": "expanded_weaponry:golden_shield"
   }
 }

@@ -1,8 +1,0 @@
-{
-	"parent": "expanded_weaponry:item/hammer",
-	"texture_size": [26, 26],
-	"textures": {
-		"0": "expanded_weaponry:item/model/copper_hammer",
-		"particle": "expanded_weaponry:item/model/copper_hammer"
-	}
-}

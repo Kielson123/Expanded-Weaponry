@@ -1,12 +1,16 @@
 {
   "required": true,
   "package": "com.kielson.mixin",
-  "compatibilityLevel": "JAVA_25",
+  "compatibilityLevel": "JAVA_21",
   "mixins": [
     "ArrowEntityMixin",
     "CreativeModeTabMixin",
     "LivingEntityMixin",
+    "PlayerMixin",
     "ShieldDecorationRecipeMixin"
+  ],
+  "client": [
+    "client.ItemRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
