@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "expanded_weaponry",
-	"version": "1.0.3",
+	"version": "${version}",
 	"name": "Expanded Weaponry",
 	"description": "A mod that aims to expand on Minecraft combat through new equipment.",
 	"authors": [
@@ -28,10 +28,10 @@
 		"expanded_weaponry.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.2",
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
 		"java": ">=25",
-		"fabric-api": ">=0.152.2+26.2"
+		"fabric-api": ">=${fabric_api_version}"
 	},
 	"accessWidener" : "expanded_weaponry.accesswidener"
 }

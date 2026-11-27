@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:golden_hammer"
+        "recipes": "expanded_weaponry:golden_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

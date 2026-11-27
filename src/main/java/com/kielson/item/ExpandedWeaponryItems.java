@@ -73,7 +73,7 @@ public class ExpandedWeaponryItems {
     public static final Item DIAMOND_GREATSWORD = ItemHelper.registerItem(MOD_ID, "diamond_greatsword",
             properties -> new GreatswordItem(ToolMaterial.DIAMOND, properties), new Item.Properties());
     public static final Item NETHERITE_GREATSWORD = ItemHelper.registerItem(MOD_ID, "netherite_greatsword",
-            properties -> new GreatswordItem(ToolMaterial.NETHERITE, properties), new Item.Properties());
+            properties -> new GreatswordItem(ToolMaterial.NETHERITE, properties.fireResistant()), new Item.Properties());
 
     //Shields
     public static final Item WOODEN_SHIELD = ItemHelper.registerItem(MOD_ID, "wooden_shield",
@@ -89,7 +89,7 @@ public class ExpandedWeaponryItems {
     public static final Item DIAMOND_SHIELD = ItemHelper.registerItem(MOD_ID, "diamond_shield",
             properties -> new CustomShield(ExpandedWeaponryShieldMaterials.DIAMOND, properties), new Item.Properties());
     public static final Item NETHERITE_SHIELD = ItemHelper.registerItem(MOD_ID, "netherite_shield",
-            properties -> new CustomShield(ExpandedWeaponryShieldMaterials.NETHRITE, properties), new Item.Properties());
+            properties -> new CustomShield(ExpandedWeaponryShieldMaterials.NETHERITE, properties.fireResistant()), new Item.Properties());
 
     //Ranged
     public static final Item LONGBOW = ItemHelper.registerItem(MOD_ID, "longbow",
@@ -97,59 +97,52 @@ public class ExpandedWeaponryItems {
     public static final Item SLINGSHOT = ItemHelper.registerItem(MOD_ID, "slingshot", SlingshotItem::new, new Item.Properties());
 
     //Armor
-    public static final Item HEAVY_COPPER_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_copper_helmet", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.HELMET, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.HELMET));
-    public static final Item HEAVY_COPPER_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_copper_chestplate", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.CHESTPLATE, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.CHESTPLATE));
-    public static final Item HEAVY_COPPER_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_copper_leggings", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.LEGGINGS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.LEGGINGS));
-    public static final Item HEAVY_COPPER_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_copper_boots", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.BOOTS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.BOOTS));
+    public static final Item HEAVY_COPPER_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_copper_helmet",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.HELMET, properties), new Item.Properties());
+    public static final Item HEAVY_COPPER_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_copper_chestplate",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.CHESTPLATE, properties), new Item.Properties());
+    public static final Item HEAVY_COPPER_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_copper_leggings",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.LEGGINGS, properties), new Item.Properties());
+    public static final Item HEAVY_COPPER_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_copper_boots",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_COPPER, ArmorType.BOOTS, properties), new Item.Properties());
 
-    public static final Item HEAVY_IRON_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_iron_helmet", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.HELMET, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.HELMET));
-    public static final Item HEAVY_IRON_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_iron_chestplate", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.CHESTPLATE, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.CHESTPLATE));
-    public static final Item HEAVY_IRON_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_iron_leggings", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.LEGGINGS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.LEGGINGS));
-    public static final Item HEAVY_IRON_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_iron_boots", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.BOOTS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.BOOTS));
+    public static final Item HEAVY_IRON_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_iron_helmet",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.HELMET, properties), new Item.Properties());
+    public static final Item HEAVY_IRON_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_iron_chestplate",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.CHESTPLATE, properties), new Item.Properties());
+    public static final Item HEAVY_IRON_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_iron_leggings",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.LEGGINGS, properties), new Item.Properties());
+    public static final Item HEAVY_IRON_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_iron_boots",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_IRON, ArmorType.BOOTS, properties), new Item.Properties());
 
-    public static final Item HEAVY_GOLDEN_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_golden_helmet", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.HELMET, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.HELMET));
-    public static final Item HEAVY_GOLDEN_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_golden_chestplate", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.CHESTPLATE, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.CHESTPLATE));
-    public static final Item HEAVY_GOLDEN_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_golden_leggings", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.LEGGINGS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.LEGGINGS));
-    public static final Item HEAVY_GOLDEN_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_golden_boots", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.BOOTS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.BOOTS));
+    public static final Item HEAVY_GOLDEN_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_golden_helmet",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.HELMET, properties), new Item.Properties());
+    public static final Item HEAVY_GOLDEN_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_golden_chestplate",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.CHESTPLATE, properties), new Item.Properties());
+    public static final Item HEAVY_GOLDEN_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_golden_leggings",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.LEGGINGS, properties), new Item.Properties());
+    public static final Item HEAVY_GOLDEN_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_golden_boots",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_GOLD, ArmorType.BOOTS, properties), new Item.Properties());
 
-    public static final Item HEAVY_DIAMOND_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_diamond_helmet", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.HELMET, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.HELMET));
-    public static final Item HEAVY_DIAMOND_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_diamond_chestplate", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.CHESTPLATE, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.CHESTPLATE));
-    public static final Item HEAVY_DIAMOND_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_diamond_leggings", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.LEGGINGS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.LEGGINGS));
-    public static final Item HEAVY_DIAMOND_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_diamond_boots", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.BOOTS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.BOOTS));
+    public static final Item HEAVY_DIAMOND_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_diamond_helmet",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.HELMET, properties), new Item.Properties());
+    public static final Item HEAVY_DIAMOND_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_diamond_chestplate",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.CHESTPLATE, properties), new Item.Properties());
+    public static final Item HEAVY_DIAMOND_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_diamond_leggings",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.LEGGINGS, properties), new Item.Properties());
+    public static final Item HEAVY_DIAMOND_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_diamond_boots",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_DIAMOND, ArmorType.BOOTS, properties), new Item.Properties());
 
-    public static final Item HEAVY_NETHERITE_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_netherite_helmet", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.HELMET, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.HELMET).fireResistant());
-    public static final Item HEAVY_NETHERITE_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_netherite_chestplate", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.CHESTPLATE, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.CHESTPLATE).fireResistant());
-    public static final Item HEAVY_NETHERITE_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_netherite_leggings", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.LEGGINGS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.LEGGINGS).fireResistant());
-    public static final Item HEAVY_NETHERITE_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_netherite_boots", properties -> new HeavyArmorItem(
-            ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.BOOTS, properties), new Item.Properties().humanoidArmor(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.BOOTS).fireResistant());
+    public static final Item HEAVY_NETHERITE_HELMET = ItemHelper.registerItem(MOD_ID, "heavy_netherite_helmet",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.HELMET, properties), new Item.Properties().fireResistant());
+    public static final Item HEAVY_NETHERITE_CHESTPLATE = ItemHelper.registerItem(MOD_ID, "heavy_netherite_chestplate",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.CHESTPLATE, properties), new Item.Properties().fireResistant());
+    public static final Item HEAVY_NETHERITE_LEGGINGS = ItemHelper.registerItem(MOD_ID, "heavy_netherite_leggings",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.LEGGINGS, properties), new Item.Properties().fireResistant());
+    public static final Item HEAVY_NETHERITE_BOOTS = ItemHelper.registerItem(MOD_ID, "heavy_netherite_boots",
+            properties -> new HeavyArmorItem(ExpandedWeaponryArmorMaterials.HEAVY_NETHERITE, ArmorType.BOOTS, properties), new Item.Properties().fireResistant());
 
     public static void initialize() {
-        ItemHelper.registerDynamicShield(MOD_ID, "wooden_shield");
-        ItemHelper.registerDynamicShield(MOD_ID, "stone_shield");
-        ItemHelper.registerDynamicShield(MOD_ID, "copper_shield");
-        ItemHelper.registerDynamicShield(MOD_ID, "iron_shield");
-        ItemHelper.registerDynamicShield(MOD_ID, "golden_shield");
-        ItemHelper.registerDynamicShield(MOD_ID, "diamond_shield");
-        ItemHelper.registerDynamicShield(MOD_ID, "netherite_shield");
     }
 
     public static class Groups{

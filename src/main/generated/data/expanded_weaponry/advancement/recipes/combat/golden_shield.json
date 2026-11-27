@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:golden_shield"
+        "recipes": "expanded_weaponry:golden_shield"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

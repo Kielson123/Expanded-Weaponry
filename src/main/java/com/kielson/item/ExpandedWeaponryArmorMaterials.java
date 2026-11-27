@@ -32,7 +32,7 @@ public interface ExpandedWeaponryArmorMaterials extends ArmorMaterials {
         static ResourceKey<EquipmentAsset> HEAVY_IRON = register("heavy_iron");
         static ResourceKey<EquipmentAsset> HEAVY_GOLD = register("heavy_gold");
         static ResourceKey<EquipmentAsset> HEAVY_DIAMOND = register("heavy_diamond");
-        static ResourceKey<EquipmentAsset> HEAVY_NETHERITE = register("heavy_netherite");;
+        static ResourceKey<EquipmentAsset> HEAVY_NETHERITE = register("heavy_netherite");
 
         static ResourceKey<EquipmentAsset> register(String name) {
             return ResourceKey.create(ROOT_ID, Identifier.fromNamespaceAndPath(MOD_ID, name));

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:heavy_iron_leggings"
+        "recipes": "expanded_weaponry:heavy_iron_leggings"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -8,7 +8,6 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.world.item.Item;
 import org.jspecify.annotations.NonNull;
 
-import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 public class ExpandedWeaponryEnglishLangProvider extends FabricLanguageProvider {

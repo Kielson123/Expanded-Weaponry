@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:heavy_copper_helmet"
+        "recipes": "expanded_weaponry:heavy_copper_helmet"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:iron_shield"
+        "recipes": "expanded_weaponry:iron_shield"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

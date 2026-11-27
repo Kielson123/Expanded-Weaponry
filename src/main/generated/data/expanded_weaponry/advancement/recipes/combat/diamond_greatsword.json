@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:diamond_greatsword"
+        "recipes": "expanded_weaponry:diamond_greatsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -1,7 +1,7 @@
 package com.kielson.datagen;
 
+import com.kielson.client.ClientItemHelper;
 import com.kielson.item.ExpandedWeaponryItems;
-import com.kielson.util.ItemHelper;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
@@ -42,7 +42,7 @@ public class ExpandedWeaponryModelProvider extends FabricModelProvider {
             itemModelGenerator.generateFlatItem(item, ModelTemplates.FLAT_ITEM);
         }
         for (Item item : ExpandedWeaponryItems.Groups.SHIELDS) {
-            ItemHelper.generateShield(itemModelGenerator, MOD_ID, item.toString(), (ShieldItem) item);
+            ClientItemHelper.generateShield(itemModelGenerator, MOD_ID, item.toString(), (ShieldItem) item);
         }
     }
 }

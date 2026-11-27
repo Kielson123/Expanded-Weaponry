@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:wooden_shield"
+        "recipes": "expanded_weaponry:wooden_shield"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
@@ -31,8 +31,8 @@
   "requirements": [
     [
       "has_the_recipe",
-      "planks",
-      "wood"
+      "wood",
+      "planks"
     ]
   ],
   "rewards": {

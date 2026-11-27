@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:slingshot"
+        "recipes": "expanded_weaponry:slingshot"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

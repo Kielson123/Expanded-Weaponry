@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:copper_shield"
+        "recipes": "expanded_weaponry:copper_shield"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:wooden_dagger"
+        "recipes": "expanded_weaponry:wooden_dagger"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

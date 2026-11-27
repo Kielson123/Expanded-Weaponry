@@ -45,7 +45,7 @@ public class ExpandedWeaponryShieldMaterials{
             4.0F,
             ItemTags.DIAMOND_TOOL_MATERIALS);
 
-    public static final ShieldMaterial NETHRITE = new ShieldMaterial(
+    public static final ShieldMaterial NETHERITE = new ShieldMaterial(
             800,
             8.0F,
             0.98F,

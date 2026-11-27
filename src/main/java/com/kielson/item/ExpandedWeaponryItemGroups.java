@@ -39,7 +39,7 @@ public class ExpandedWeaponryItemGroups {
                 output.accept(ExpandedWeaponryItems.LONGBOW);
                 output.accept(ExpandedWeaponryItems.SLINGSHOT);
 
-                for(int i = 0; i < 5; i++){
+                for (int i = 0; i < ExpandedWeaponryItems.Groups.HEAVY_HELMETS.length; i++) {
                     output.accept(ExpandedWeaponryItems.Groups.HEAVY_HELMETS[i]);
                     output.accept(ExpandedWeaponryItems.Groups.HEAVY_CHESTPLATES[i]);
                     output.accept(ExpandedWeaponryItems.Groups.HEAVY_LEGGINGS[i]);
@@ -70,7 +70,7 @@ public class ExpandedWeaponryItemGroups {
             content.insertAfter(Items.BOW, ExpandedWeaponryItems.LONGBOW);
             content.insertAfter(Items.CROSSBOW, ExpandedWeaponryItems.SLINGSHOT);
 
-            for(int i = 0; i < 5; i++){
+            for (int i = 0; i < ExpandedWeaponryItems.Groups.HEAVY_HELMETS.length; i++) {
                 content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_HELMETS[i]);
                 content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_CHESTPLATES[i]);
                 content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_LEGGINGS[i]);

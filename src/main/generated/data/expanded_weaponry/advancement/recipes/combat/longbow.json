@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "expanded_weaponry:longbow"
+        "recipes": "expanded_weaponry:longbow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
