@@ -5,27 +5,26 @@ import com.kielson.item.ExpandedWeaponryItems;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
-import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.*;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ShieldItem;
-import org.jspecify.annotations.NonNull;
 
 import static com.kielson.ExpandedWeaponry.MOD_ID;
 
 @Environment(EnvType.CLIENT)
 public class ExpandedWeaponryModelProvider extends FabricModelProvider {
-    public ExpandedWeaponryModelProvider(FabricPackOutput output) {
+    public ExpandedWeaponryModelProvider(FabricDataOutput output) {
         super(output);
     }
 
     @Override
-    public void generateBlockStateModels(@NonNull BlockModelGenerators blockStateModelGenerator) {}
+    public void generateBlockStateModels(BlockModelGenerators blockStateModelGenerator) {}
 
     @Override
-    public void generateItemModels(@NonNull ItemModelGenerators itemModelGenerator) {
+    public void generateItemModels(ItemModelGenerators itemModelGenerator) {
         for (Item item : ExpandedWeaponryItems.Groups.DAGGERS) {
             itemModelGenerator.generateFlatItem(item, ModelTemplates.FLAT_HANDHELD_ITEM);
         }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:stone_twin_blade_sword"
+        "recipe": "expanded_weaponry:stone_twin_blade_sword"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

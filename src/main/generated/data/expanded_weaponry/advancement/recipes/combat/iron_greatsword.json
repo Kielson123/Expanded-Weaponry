@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:iron_greatsword"
+        "recipe": "expanded_weaponry:iron_greatsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:heavy_netherite_leggings_smithing"
+        "recipe": "expanded_weaponry:heavy_netherite_leggings_smithing"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

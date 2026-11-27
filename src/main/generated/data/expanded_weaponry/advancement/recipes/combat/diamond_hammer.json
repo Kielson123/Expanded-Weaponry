@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:diamond_hammer"
+        "recipe": "expanded_weaponry:diamond_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

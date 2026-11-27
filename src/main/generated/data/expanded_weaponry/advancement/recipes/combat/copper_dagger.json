@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:copper_dagger"
+        "recipe": "expanded_weaponry:copper_dagger"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

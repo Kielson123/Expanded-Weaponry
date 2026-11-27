@@ -16,5 +16,6 @@ public class ExpandedWeaponry implements ModInitializer {
 		ExpandedWeaponryItemGroups.initialize();
 		ExpandedWeaponryTags.initialize();
 		ExpandedWeaponryLootTables.initialize();
+		ExpandedWeaponryVillagerTrades.initialize();
 	}
 }

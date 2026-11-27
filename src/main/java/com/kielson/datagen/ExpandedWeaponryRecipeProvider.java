@@ -1,32 +1,29 @@
 package com.kielson.datagen;
 
 import com.kielson.item.ExpandedWeaponryItems;
-import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
-import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
+import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
-import org.jspecify.annotations.NonNull;
 
 import java.util.concurrent.CompletableFuture;
 
 public class ExpandedWeaponryRecipeProvider extends FabricRecipeProvider {
 
-    public ExpandedWeaponryRecipeProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> completableFuture) {
+    public ExpandedWeaponryRecipeProvider(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> completableFuture) {
         super(output, completableFuture);
     }
 
     @Override
-    protected @NonNull RecipeProvider createRecipeProvider(HolderLookup.@NonNull Provider registryLookup, @NonNull BootstrapContext<Recipe<?>> recipes, @NonNull BootstrapContext<Advancement> advancements) {
-        return new RecipeProvider(recipes, advancements) {
+    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registryLookup, RecipeOutput exporter) {
+        return new RecipeProvider(registryLookup, exporter) {
             @Override
             public void buildRecipes() {
                 daggerRecipe(ExpandedWeaponryItems.WOODEN_DAGGER, ItemTags.WOODEN_TOOL_MATERIALS, "planks");
@@ -88,7 +85,7 @@ public class ExpandedWeaponryRecipeProvider extends FabricRecipeProvider {
                         .save(output);
 
                 heavyArmorSet(
-                        ItemTags.COPPER_TOOL_MATERIALS, Items.COPPER_BLOCK.weathering().unaffected(), "copper",
+                        ItemTags.COPPER_TOOL_MATERIALS, Items.COPPER_BLOCK, "copper",
                         ExpandedWeaponryItems.HEAVY_COPPER_HELMET, ExpandedWeaponryItems.HEAVY_COPPER_CHESTPLATE,
                         ExpandedWeaponryItems.HEAVY_COPPER_LEGGINGS, ExpandedWeaponryItems.HEAVY_COPPER_BOOTS
                 );
@@ -210,7 +207,7 @@ public class ExpandedWeaponryRecipeProvider extends FabricRecipeProvider {
     }
 
     @Override
-    public @NonNull String getName() {
+    public String getName() {
         return "ExpandedWeaponryRecipeProvider";
     }
 }

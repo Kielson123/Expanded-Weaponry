@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:netherite_twin_blade_sword_smithing"
+        "recipe": "expanded_weaponry:netherite_twin_blade_sword_smithing"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -1,7 +1,7 @@
 package com.kielson.item;
 
-import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
-import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
@@ -17,9 +17,9 @@ public class ExpandedWeaponryItemGroups {
             BuiltInRegistries.CREATIVE_MODE_TAB.key(), Identifier.fromNamespaceAndPath(MOD_ID, "expanded_weaponry")
     );
 
-    public static final CreativeModeTab EXPANDED_WEAPONRY_TAB = FabricCreativeModeTab.builder()
+    public static final CreativeModeTab EXPANDED_WEAPONRY_TAB = FabricItemGroup.builder()
             .icon(() -> new ItemStack(ExpandedWeaponryItems.GOLDEN_HAMMER)).title(Component.translatable("itemGroup." + MOD_ID))
-            .displayItems((_, output) -> {
+            .displayItems((parameters, output) -> {
                 for(Item daggerItem : ExpandedWeaponryItems.Groups.DAGGERS){
                     output.accept(daggerItem);
                 }
@@ -49,32 +49,32 @@ public class ExpandedWeaponryItemGroups {
             }).build();
 
     private static void addItemsToCombat(){
-        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(content -> {
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT).register(content -> {
 
             for(Item daggerItem : ExpandedWeaponryItems.Groups.DAGGERS){
-                content.insertBefore(Items.TRIDENT, daggerItem);
+                content.addBefore(Items.TRIDENT, daggerItem);
             }
             for(Item hammerItem : ExpandedWeaponryItems.Groups.HAMMERS){
-                content.insertBefore(Items.TRIDENT, hammerItem);
+                content.addBefore(Items.TRIDENT, hammerItem);
             }
             for(Item twinBladeSwordItem : ExpandedWeaponryItems.Groups.TWIN_BLADE_SWORDS){
-                content.insertBefore(Items.TRIDENT, twinBladeSwordItem);
+                content.addBefore(Items.TRIDENT, twinBladeSwordItem);
             }
             for(Item greatswordItem : ExpandedWeaponryItems.Groups.GREATSWORDS){
-                content.insertBefore(Items.TRIDENT, greatswordItem);
+                content.addBefore(Items.TRIDENT, greatswordItem);
             }
             for(Item shieldItem : ExpandedWeaponryItems.Groups.SHIELDS){
-                content.insertBefore(Items.LEATHER_HELMET, shieldItem);
+                content.addBefore(Items.LEATHER_HELMET, shieldItem);
             }
 
-            content.insertAfter(Items.BOW, ExpandedWeaponryItems.LONGBOW);
-            content.insertAfter(Items.CROSSBOW, ExpandedWeaponryItems.SLINGSHOT);
+            content.addAfter(Items.BOW, ExpandedWeaponryItems.LONGBOW);
+            content.addAfter(Items.CROSSBOW, ExpandedWeaponryItems.SLINGSHOT);
 
             for (int i = 0; i < ExpandedWeaponryItems.Groups.HEAVY_HELMETS.length; i++) {
-                content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_HELMETS[i]);
-                content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_CHESTPLATES[i]);
-                content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_LEGGINGS[i]);
-                content.insertBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_BOOTS[i]);
+                content.addBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_HELMETS[i]);
+                content.addBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_CHESTPLATES[i]);
+                content.addBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_LEGGINGS[i]);
+                content.addBefore(Items.TURTLE_HELMET, ExpandedWeaponryItems.Groups.HEAVY_BOOTS[i]);
             }
         });
     }

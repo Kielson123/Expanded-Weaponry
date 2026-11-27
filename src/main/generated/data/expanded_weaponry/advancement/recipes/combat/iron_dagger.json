@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "expanded_weaponry:iron_dagger"
+        "recipe": "expanded_weaponry:iron_dagger"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

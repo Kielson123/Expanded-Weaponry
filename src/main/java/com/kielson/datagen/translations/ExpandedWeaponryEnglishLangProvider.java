@@ -2,21 +2,20 @@ package com.kielson.datagen.translations;
 
 import com.kielson.item.ExpandedWeaponryItemGroups;
 import com.kielson.item.ExpandedWeaponryItems;
-import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.item.Item;
-import org.jspecify.annotations.NonNull;
 
 import java.util.concurrent.CompletableFuture;
 
 public class ExpandedWeaponryEnglishLangProvider extends FabricLanguageProvider {
-    public ExpandedWeaponryEnglishLangProvider(FabricPackOutput dataOutput, CompletableFuture<HolderLookup.Provider> registryLookup) {
+    public ExpandedWeaponryEnglishLangProvider(FabricDataOutput dataOutput, CompletableFuture<HolderLookup.Provider> registryLookup) {
         super(dataOutput, "en_us", registryLookup);
     }
 
     @Override
-    public void generateTranslations(HolderLookup.@NonNull Provider holderLookup, @NonNull TranslationBuilder translationBuilder) {
+    public void generateTranslations(HolderLookup.Provider holderLookup, TranslationBuilder translationBuilder) {
         translationBuilder.add(ExpandedWeaponryItemGroups.EXPANDED_WEAPONRY_KEY, "Expanded Weaponry");
         translationBuilder.add(ExpandedWeaponryItems.LONGBOW, "Longbow");
         translationBuilder.add(ExpandedWeaponryItems.SLINGSHOT, "Slingshot");
