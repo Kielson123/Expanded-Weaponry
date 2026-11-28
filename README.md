@@ -4,7 +4,7 @@ Expanded Weaponry is a mod that enhances Minecraft combat in many ways. Its main
 I highly advise combining this mod with [Better Combat](https://modrinth.com/mod/better-combat)(if avaible for the selected version) as it offers cool animations that enhance gameplay and enable you to dual-wield weapons.
 
 
-# New items
+# List of content
 <details>
 <summary>Melee weapons</summary>
 
@@ -91,9 +91,9 @@ Material tiers of shields. With every tier the shields block higher percentage o
 ![Shields in inventory](https://cdn.modrinth.com/data/cached_images/5343e15b0e8131a8c560d6729a9310924fa5b396.png)
 
 Shield stats:
-- Min. **x** Damage Blocked
-- **x**% Damage Blocked
-- **x**s of Disabled Cooldown
+- Min. **X** Damage Blocked
+- **X**% Damage Blocked
+- **X**s of Disabled Cooldown
 
 Example shield stats for Iron Shield:</br>
 ![Example shield stats (Iron Shield)](https://cdn.modrinth.com/data/cached_images/4a80cfcfa567036fd2ca1e621e243a4f28edc471.png)
@@ -101,6 +101,7 @@ Example shield stats for Iron Shield:</br>
 
 
 # Future plans
-- Light armor - less expensive to craft, less protection</br>
+- Light armor (less expensive to craft, less protection)</br>
+- Enchantments for new weapons</br>
 
-Mod is updated very sporadically since I work on it in my spare time and I'm quite busy with life.
+Mod is updated very sporadically since I work on it in my spare time.
